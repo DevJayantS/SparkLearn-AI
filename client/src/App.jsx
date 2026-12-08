@@ -116,10 +116,7 @@ export default function App() {
         <div className="header-inner">
           <div className="brand-block">
             <div className="brand-mark" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <path d="M12 3 2 8l10 5 10-5-10-5Z" />
-                <path d="M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5" />
-              </svg>
+              <img src="/logo.png" alt="" width="44" height="44" className="brand-logo" />
             </div>
             <div>
               <h1 className="brand-title">SparkLearn AI</h1>

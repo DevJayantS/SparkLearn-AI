@@ -111,14 +111,19 @@ body {
 }
 
 .brand-mark {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 10px;
-  display: grid;
-  place-items: center;
-  background-color: var(--bg-brand-soft);
-  color: var(--brand);
+  overflow: hidden;
+  background-color: #07041a;
   flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .brand-title {
