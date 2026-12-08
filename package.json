@@ -1,0 +1,14 @@
+{
+  "name": "ai-quiz-course-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple AI Quiz and Course Generator powered by React, Node.js, and Gemini API",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test"
+  }
+}
